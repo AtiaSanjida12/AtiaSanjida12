@@ -1,16 +1,28 @@
-## Hi there 👋
+<h1 align="center">Hi 👋, I'm Atia Sanjida</h1>
+<h3 align="center">CSE Student | East West University</h3>
 
-<!--
-**AtiaSanjida12/AtiaSanjida12** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+---
 
-Here are some ideas to get you started:
+### 🎓 Education
+- BSc in Computer Science & Engineering
+- East West University
+- 3rd Semester
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+### 💻 Currently Learning
+- C Programming
+- Discrete Mathematics
+- Problem Solving Techniques
+
+---
+
+### 🛠️ Languages & Tools
+- C
+- Git & GitHub
+- VS Code
+
+---
+
+### 🎯 Career Goal
+To build strong programming fundamentals and become a professional software developer.
